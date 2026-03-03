@@ -1,0 +1,109 @@
+{
+  "projectType": "api-service",
+  "projectName": "PicPilot",
+  "projectDescription": "AI-powered API service for generating stunning product photography and visual content using state-of-the-art text-to-image and image-to-video models.",
+  "theme": "aspen",
+  "primaryColor": "#8B5CF6",
+  "lightColor": "#A78BFA",
+  "darkColor": "#7C3AED",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation"
+            ]
+          },
+          {
+            "group": "Deployment",
+            "pages": [
+              "deployment/docker",
+              "deployment/local",
+              "deployment/infrastructure"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/models",
+              "concepts/pipelines",
+              "concepts/batching"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "api/overview",
+              "api/authentication"
+            ]
+          },
+          {
+            "group": "Endpoints",
+            "pages": [
+              "api/flux-inpainting",
+              "api/sdxl-generation",
+              "api/sdxl-outpainting",
+              "api/image-to-video"
+            ]
+          },
+          {
+            "group": "Configuration",
+            "pages": [
+              "api/settings",
+              "api/optimization"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Guides",
+        "groups": [
+          {
+            "group": "Use Cases",
+            "pages": [
+              "guides/product-photography",
+              "guides/image-editing",
+              "guides/video-generation"
+            ]
+          },
+          {
+            "group": "Advanced",
+            "pages": [
+              "guides/batch-processing",
+              "guides/performance-tuning",
+              "guides/custom-models"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Flux Inpainting for detailed image editing",
+    "SDXL with LoRA for high-quality image generation",
+    "SDXL Outpainting for seamless image extension",
+    "Image to Video Generation using CogVideoX",
+    "Batch processing support with configurable sizes",
+    "GPU-accelerated inference with optimization support"
+  ],
+  "publicApiSurface": [
+    "POST /api/v2/painting/flux - Flux Inpainting endpoint",
+    "POST /api/v2/generate/sdxl - SDXL Generation endpoint",
+    "POST /api/v2/painting/sdxl_outpainting - SDXL Outpainting endpoint",
+    "POST /api/v2/image2video/cogvideox - Image to Video endpoint",
+    "FluxInpaintingAPI - LitServe API for Flux inpainting",
+    "SDXLLoraAPI - LitServe API for SDXL generation",
+    "OutpaintingAPI - LitServe API for outpainting",
+    "ImageToVideoAPI - LitServe API for image-to-video conversion"
+  ]
+}
